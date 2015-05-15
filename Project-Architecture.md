@@ -1,5 +1,5 @@
 ## Third-Party Service
-[[Third Party Application API]]
+[[Third Party Service]]
 
 ## User Authenticator Application
 [[User Authentication Application]]
