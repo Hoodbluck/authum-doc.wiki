@@ -7,6 +7,11 @@ A user can register to "Cantaloupe" to start authenticating through the service.
 POST /user
 ```
 **Parameters**
+
+Parameter | Type   | Content
+---       | ---    | ---
+`user`    | `json` | See the [[Models]] page for our Model structures
+
 ### User Authentication Response
 When an authentication is requested to the user, it can be responded (confirmed or declined) or time out.
 
