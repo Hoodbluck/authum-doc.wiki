@@ -1,3 +1,4 @@
-[[Home]] > Project Architecture
+[[Home]] 
+> [[Project Architecture]]
 * [[Third Party Service]]
 * [[User Authentication Application]]
