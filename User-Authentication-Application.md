@@ -1,4 +1,5 @@
-## User Registration
+## Actions
+### User Registration
 A user can register to "Cantaloupe" to start authenticating through the service.
 
 **1. Register user**
@@ -6,7 +7,7 @@ A user can register to "Cantaloupe" to start authenticating through the service.
 POST /user
 ```
 **Parameters**
-## User Authentication Response
+### User Authentication Response
 When an authentication is requested to the user, it can be responded (confirmed or declined) or time out.
 
 **1. Respond user authentication request**
