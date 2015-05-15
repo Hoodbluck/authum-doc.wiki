@@ -1,5 +1,5 @@
 [[Home]] 
-> -[[Cantaloupe Overview]]
+> -[[Project Overview]]
 
 > -[[Project Architecture]]
 * [[Third Party Service]]
