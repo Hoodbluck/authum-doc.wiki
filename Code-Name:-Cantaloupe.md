@@ -9,4 +9,4 @@ Signing up and account/password maintenance (including password recovery and the
 Project "Cantaloupe" attempts to provide a more personal approach on application signing-in without the hassles of providing additional permissions for third-party accounts (such as facebook, gmail or github) that may be undesired through an authentication request and user physical confirmation.
 
 # Approach
-The service provides a [[Third-Party Application API]] for registering and authentication requests and a [[User Authentication Mobile Application]].
+The service provides a [[Third-Party Application API]] for registering and authentication requests and a [[User Authentication Application]].
