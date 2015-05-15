@@ -6,4 +6,4 @@ This wiki provides a stand point for project and architecture definition for us.
 About Cantaloupe | Project Architecture
 --- | ---
 [[Cantaloupe Overview]] | [[Project Architecture]]
-Overview for Project "Cantaloupe" | Project Architecture Definition
+Application's overview. | Application definitions.
