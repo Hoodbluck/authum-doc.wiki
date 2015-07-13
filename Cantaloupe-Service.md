@@ -1,4 +1,4 @@
-The **Third-Party service** provides the core functionality (application registering, user authentication request, etc.) for subscribing third-party applications.
+The **Cantaloupe Service** provides the core functionality (application registering, user authentication request, etc.) for subscribing third-party applications.
 
 ## Application Registration
 Third-party applications, such as a web or mobile application can register through "Cantaloupe" and enable authentication through the service.
