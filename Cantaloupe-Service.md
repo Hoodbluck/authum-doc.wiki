@@ -2,6 +2,7 @@ The **Cantaloupe Service** provides the core functionality (application register
 
 ## Application Registration
 __NOTE:__ This mechanism will change in order to accommodate OAuth 2.
+
 A Third-party applications can register through "Cantaloupe" and enable authentication through the service.
 
 **1. Register application**
