@@ -2,5 +2,5 @@
 > -[[Project Overview]]
 
 > -[[Project Architecture]]
-* [[Third Party Service]]
+* [[Cantaloupe Service]]
 * [[User Authentication Application]]
