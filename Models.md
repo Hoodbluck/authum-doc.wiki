@@ -1,5 +1,7 @@
 These represent common model structures for data interaction on the "Authum" app.
 ## User
+This model represents Authum users.
+
 Field | Type | Description
 ---   | ---  | ---
 `userId` | `long` | User's id.
