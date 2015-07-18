@@ -25,6 +25,24 @@ Code | Status | Value | Description
 `-1`   | `user_invalid` | `{depends on validation}` | The user's structure on contents are invalid.
 `-1`   | `user_already_registered` | `"This email is already registered"` | The user's email is already registered. 
 
+## User Device Token Registration
+If the deviceToken was not sent in the registration it can be added later on.
+```
+/POST /user/{userId}/deviceToken
+```
+### Parameters
+Name|  Type | Content
+--- | ---  | ---
+`deviceToken` | `string` | The user's device token for notifications.
+
+### Response
+See generic **AuthumResponse** structure on [Models](https://github.com/Hoodbluck/doc/wiki/Models#authumresponse) page.
+
+Code | Status | Value | Description
+---    | ---  | ---   | ---
+`0`    | `success` | `User device token updated.` | The user's device token is updated.
+`-1`   | `user_invalid_id` | `"The user id is wrong"` | The userId was invalid.
+
 ## User Log In
 See [Action Diagram here] (https://cloud.githubusercontent.com/assets/982808/8762560/98411666-2d4a-11e5-8f60-f6f66d1cfa7c.png).
 
