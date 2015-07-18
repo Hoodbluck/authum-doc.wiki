@@ -42,7 +42,7 @@ Name|  Type | Content
 If the log in process is successful, it will return the registered User object.
 See generic **AuthumResponse** structure on [Models](https://github.com/Hoodbluck/doc/wiki/Models#authumresponse) page.
 
-Status | Code | Value | Description
+Code | Status | Value | Description
 ---    | ---  | ---   | ---
 `0`    | `success` | `{user}` | The credentials are valid.
 `-1`   | `login_invalid` | `"The user's email or password is wrong"` | The credentials are invalid.
