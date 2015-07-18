@@ -6,6 +6,7 @@ Field | Type | Description
 `firstName` | `string` | User's first name.
 `lastName` | `string` | User's last name.
 `email` | `string` | User's email.
+`password` | `string` | User's password.
 `deviceToken` | `string` | User's device token.
 
 ## AuthumResponse
