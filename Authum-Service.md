@@ -42,6 +42,7 @@ Code | Status | Value | Description
 ---    | ---  | ---   | ---
 `0`    | `success` | `"The user device token is updated."` | The user's device token is updated.
 `-1`   | `user_invalid_id` | `"The user id is invalid."` | The userId was invalid.
+`-1`   | `device_token_invalid` | `"The device token is invalid."` | The deviceToken is invalid.
 
 ## User Log In
 See [Action Diagram here] (https://cloud.githubusercontent.com/assets/982808/8762560/98411666-2d4a-11e5-8f60-f6f66d1cfa7c.png).
