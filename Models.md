@@ -6,6 +6,7 @@ Field | Type | Description
 `firstName` | `string` | User's first name.
 `lastName` | `string` | User's last name.
 `email` | `string` | User's email.
+`deviceToken` | `string` | User's device token.
 
 ## AuthumResponse
 This is a generic response model returned for diverse API actions in Authum, targeted for the mobile applications.
