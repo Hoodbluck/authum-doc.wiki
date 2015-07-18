@@ -18,8 +18,28 @@ See generic **AuthumResponse** structure on [Models](https://github.com/Hoodbluc
 
 Status | Code | Value | Description
 ---    | ---  | ---   | ---
-`0`    | `success` | `{user}` | The user was successfully added.
+`0`    | `success` | `{user}` | The user was successfully registered.
 `-1`   | `user_already_registered` | `"This email is already registered"` | The user's email is already registered. 
 
 ## User Log In
 See [Action Diagram here] (https://cloud.githubusercontent.com/assets/982808/8762560/98411666-2d4a-11e5-8f60-f6f66d1cfa7c.png).
+
+A User can log in in the Authum service. The credentials of the user will be required and the registered user will be returned if authorized.
+
+```
+POST /user/login
+```
+### Parameters
+Name|  Type | Content
+--- | ---  | ---
+`user` | `string` | The user's email.
+`password` | `string` | The user's email.
+
+### Response
+If the log in process is successful, it will return the registered User object.
+See generic **AuthumResponse** structure on [Models](https://github.com/Hoodbluck/doc/wiki/Models#authumresponse) page.
+
+Status | Code | Value | Description
+---    | ---  | ---   | ---
+`0`    | `success` | `{user}` | The credentials are valid.
+`-1`   | `login_invalid` | `"The user's email or password is wrong"` | The credentials are invalid.
