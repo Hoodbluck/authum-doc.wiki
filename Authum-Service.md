@@ -1,4 +1,4 @@
-The **Authum Service** provides the core functionality (application registering, user authentication request, etc.) for subscribing third-party applications.
+The **Authum Service API** provides the core functionality (client / user registering, user login, user authentication request, etc.) for subscribing third-party applications.
 ```
 https://authum.hoodbluck.com
 ```
