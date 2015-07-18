@@ -1,28 +1,24 @@
 The **Authum Service** provides the core functionality (application registering, user authentication request, etc.) for subscribing third-party applications.
 
-## Application Registration
-__NOTE:__ This mechanism will change in order to accommodate OAuth 2.
+## User Registration
+See [Action Diagram here] (https://cloud.githubusercontent.com/assets/982808/8762580/710a53f4-2d4b-11e5-8077-123ecc2e232b.png).
+A user can be registered to Authum service, providing basic information which will be used at a later point to provide it to third party applications while registering new accounts in their infrastructures.
+```
+POST /user
+```
+### Parameters
+ Type | Content
+---  | ---
+`json` | A `User`. (See [Models](https://github.com/Hoodbluck/doc/wiki/Models#user) for 'User' data structure)
 
-A Third-party applications can register through "Authum" and enable authentication through the service.
+### Response
+If the registration process is successful, it will provide the updated User object with the userId in it.
+See generic **AuthumResponse** structure on [Models](https://github.com/Hoodbluck/doc/wiki/Models#authumresponse) page.
 
-**1. Register application**
-```
-POST /application
-```
-**Parameters**
-## User Authentication Request
-When a user attempts to sign in to a Registered Application through "Authum," the application will request to the service, which will prompt the user for authentication.
+Status | Code | Value | Description
+---    | ---  | ---   | ---
+`0`    | `success` | `{user}` | The user was successfully added.
+`-1`   | `user_already_registered` | | The user's email is already registered. 
 
-**1. Request user authentication**
-```
-POST /application/{applicationId}/authorize
-```
-**Parameters**
-## Application Unregistration
-An application can unregister from the service to stop providing "Authum"-enabled authentication.
-
-**1. Unregister application**
-```
-POST /application/{applicationId}/unregister
-```
-**Parameters**
+## User Log In
+See [Action Diagram here] (https://cloud.githubusercontent.com/assets/982808/8762560/98411666-2d4a-11e5-8f60-f6f66d1cfa7c.png).
