@@ -1,6 +1,6 @@
 ## Actions
 ### User Registration
-A user can register to "Cantaloupe" to start authenticating through the service.
+A user can register to Authum to start authenticating through the service.
 
 **1. Register user**
 ```
@@ -22,6 +22,6 @@ POST /user/authenticate
 **Parameters**
 ## Events
 ### User Authentication Requested
-When a user attempts to sign in to a Registered Application through "Cantaloupe", the service will prompt the user for authentication.
+When a user attempts to sign in to a Registered Application through Authum, the service will prompt the user for authentication.
 
 **1. Request model**
