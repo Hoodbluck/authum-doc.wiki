@@ -33,7 +33,7 @@ POST /user/login
 Name|  Type | Content
 --- | ---  | ---
 `user` | `string` | The user's email.
-`password` | `string` | The user's email.
+`password` | `string` | The user's password.
 
 ### Response
 If the log in process is successful, it will return the registered User object.
