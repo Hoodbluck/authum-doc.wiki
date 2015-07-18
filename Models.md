@@ -16,8 +16,8 @@ This is a generic response model returned for diverse API actions in Authum, tar
 
 Field | Type | Description
 ---   | ---  | ---
-`status` | `integer` | Status of the action, `-1` = failure, `0` = success, `1` = warning
-`code` | `string` | Response code, this code should be specified on the API process definition.
+`code` | `integer` | Status of the action, `-1` = failure, `0` = success, `1` = warning
+`status` | `string` | Response code, this code should be specified on the API process definition.
 `value` | `string` | Response value, this is an optional field to return information.
 
 **Note:** A status `1` means that the process did successfully executed but there is optional information that may be exposed to the user.
