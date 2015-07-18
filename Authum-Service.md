@@ -26,9 +26,9 @@ Code | Status | Value | Description
 `-1`   | `user_already_registered` | `"This email is already registered"` | The user's email is already registered. 
 
 ## User Device Token Registration
-If the deviceToken was not sent in the registration it can be added later on.
+If the deviceToken was not sent in the registration, it can be added later on.
 ```
-/POST /user/{userId}/deviceToken
+POST /user/{userId}/deviceToken
 ```
 ### Parameters
 Name|  Type | Content
