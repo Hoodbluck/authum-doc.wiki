@@ -7,7 +7,7 @@ Field | Type | Description
 `lastName` | `string` | User's last name.
 `email` | `string` | User's email.
 
-## ActionRespose
+## AuthumResponse
 This is a generic response model returned for diverse API actions in Authum, targeted for the mobile applications.
 
 Field | Type | Description
