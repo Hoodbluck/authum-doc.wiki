@@ -30,7 +30,7 @@ Code | Status | Value | Description
 `0`    | `success` | `{user}` | The user was successfully registered.
 `-1`   | `user_invalid` | `{dynamic validation message}` | The user's structure on contents are invalid.
 `-1`   | `user_already_registered` | `"This email is already registered"` | The user's email is already registered. 
-`-1`   | `user_agent_invalid`  |  `"Invalid user agent." | The received user agent header is invalid.
+`-1`   | `user_agent_invalid`  |  `"Invalid user agent."` | The received user agent header is invalid.
 ## User Device Token Registration
 If the deviceToken was not sent in the registration, it can be added later on.
 ```
