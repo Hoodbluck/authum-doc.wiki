@@ -1,4 +1,7 @@
 The **Authum Service** provides the core functionality (application registering, user authentication request, etc.) for subscribing third-party applications.
+```
+https://authum.hoodbluck.com
+```
 
 ## User Registration
 See [Action Diagram here] (https://cloud.githubusercontent.com/assets/982808/8762580/710a53f4-2d4b-11e5-8077-123ecc2e232b.png).
