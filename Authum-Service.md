@@ -19,7 +19,7 @@ See generic **AuthumResponse** structure on [Models](https://github.com/Hoodbluc
 Status | Code | Value | Description
 ---    | ---  | ---   | ---
 `0`    | `success` | `{user}` | The user was successfully added.
-`-1`   | `user_already_registered` | "This email is already registered" | The user's email is already registered. 
+`-1`   | `user_already_registered` | `"This email is already registered"` | The user's email is already registered. 
 
 ## User Log In
 See [Action Diagram here] (https://cloud.githubusercontent.com/assets/982808/8762560/98411666-2d4a-11e5-8f60-f6f66d1cfa7c.png).
