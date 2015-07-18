@@ -19,7 +19,7 @@ POST /user
 If the registration process is successful, it will provide the updated User object with the userId in it.
 See generic **AuthumResponse** structure on [Models](https://github.com/Hoodbluck/doc/wiki/Models#authumresponse) page.
 
-Status | Code | Value | Description
+Code | Status | Value | Description
 ---    | ---  | ---   | ---
 `0`    | `success` | `{user}` | The user was successfully registered.
 `-1`   | `user_already_registered` | `"This email is already registered"` | The user's email is already registered. 
