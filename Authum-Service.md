@@ -22,6 +22,7 @@ See generic **AuthumResponse** structure on [Models](https://github.com/Hoodbluc
 Code | Status | Value | Description
 ---    | ---  | ---   | ---
 `0`    | `success` | `{user}` | The user was successfully registered.
+`-1`   | `user_invalid` | `{depends on validation}` | The user's structure on contents are invalid.
 `-1`   | `user_already_registered` | `"This email is already registered"` | The user's email is already registered. 
 
 ## User Log In
