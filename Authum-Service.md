@@ -10,7 +10,7 @@ POST /user
 ### Parameters
  Type | Content
 ---  | ---
-`json` | A `User`. (See [Models](https://github.com/Hoodbluck/doc/wiki/Models#user) for 'User' data structure)
+`application/json` | A `User`. (See [Models](https://github.com/Hoodbluck/doc/wiki/Models#user) for 'User' data structure)
 
 ### Response
 If the registration process is successful, it will provide the updated User object with the userId in it.
