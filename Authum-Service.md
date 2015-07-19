@@ -104,7 +104,7 @@ POST /client
 ### Parameters
 Type | Content
 ---  | ---
-`application/json` | A client object.
+`application/json` | A client. See [Models](https://github.com/Hoodbluck/authum-doc/wiki/Models#client) for `Client` structure.
 
 ## Response
 See generic **AuthumResponse** structure on [Models](https://github.com/Hoodbluck/doc/wiki/Models#authumresponse) page.
