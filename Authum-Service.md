@@ -72,3 +72,25 @@ Code | Status | Value | Description
 ---    | ---  | ---   | ---
 `0`    | `success` | `{user}` | The credentials are valid.
 `-1`   | `login_invalid` | `"The user's email or password is wrong"` | The credentials are invalid.
+
+## User Authorization Response via userId
+If an authorization notification request is presented to the user, it can respond it to the Authum service.
+
+```
+POST /user/{userId}/client/{clientId}
+```
+### Parameters
+Name|  Type | Content
+--- | ---  | ---
+`authorized` | `boolean` | True if the user accepted, false otherwise.
+
+## User Authorization Response via email
+If an authorization notification request is presented to the user, it can respond it to the Authum service.
+
+```
+POST /user/email/{userEmail}/client/{clientId}
+```
+### Parameters
+Name|  Type | Content
+--- | ---  | ---
+`authorized` | `boolean` | True if the user accepted, false otherwise.
