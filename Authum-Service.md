@@ -132,3 +132,17 @@ Code | Status | Value | Description
 `0`    | `success` | `user` | The authorized user. See [Models](https://github.com/Hoodbluck/authum-doc/wiki/Models#user) for user structure.
 `-1`   | `user_time_out` | | The user notification was never engaged.
 `-1`   | `user_unauthorized` | | The user declined or failed the notification authentication.
+
+# Notification
+## APNS Notification
+The APNS Notification's payload looks like this:
+```
+{
+    "aps": {
+        "alert": "Alert content",
+        "category": "AUTHENTICATE_CATEGORY"
+    },
+    "clientId": "clientId"
+}
+```
+__NOTE:__ The `clientId` is a `String`
