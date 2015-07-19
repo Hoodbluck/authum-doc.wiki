@@ -136,7 +136,7 @@ Code | Status | Value | Description
 # Notification
 The notifications are managed through the client's user agent, which currently supports GCM (Google's Cloud Message) and APNS (Apple Push Notification Service).
 ## APNS Notification
-The APNS Notification's payload looks like this:
+The APNS Notification's payload:
 ```
 {
     "aps": {
@@ -144,6 +144,22 @@ The APNS Notification's payload looks like this:
         "category": "AUTHENTICATE_CATEGORY"
     },
     "clientId": "clientId"
+}
+```
+__NOTE:__ The `clientId` is a `String`
+
+## GCM Notification
+The GCM Notification's payload:
+```
+{
+    "registration_ids": "registrationId",
+    "data": {
+        "contentType": "payload",
+        "data": {
+            "message": "Alert message",
+            "clientId": "clientId"
+        }
+    }
 }
 ```
 __NOTE:__ The `clientId` is a `String`
