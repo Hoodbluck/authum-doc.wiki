@@ -108,7 +108,7 @@ See generic **AuthumResponse** structure on [Models](https://github.com/Hoodbluc
 
 Code | Status | Value | Description
 ---    | ---  | ---   | ---
-`0`    | `success` | `` | The client was registered.
+`0`    | `success` | | The client was registered.
 
 ## Client Authorization Request
 A Client (third-party application) can request authorization to a given user for their application.
