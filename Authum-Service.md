@@ -77,13 +77,13 @@ Code | Status | Value | Description
 If an authorization notification request is presented to the user, it can respond it to the Authum service.
 
 ```
-POST /user/{userId}/client/{clientId}
+POST /user/{userId}/client/{clientId}/auth
 ```
 
 __NOTE:__ This also can be responded via email:
 
 ```
-POST /user/email/{userEmail}/client/{clientId}
+POST /user/email/{userEmail}/client/{clientId}/auth
 ```
 
 ### Parameters
@@ -115,13 +115,13 @@ A Client (third-party application) can request authorization to a given user for
 This is an synchronous call that will wait for the user's authorization with a timeout of 25 seconds.
 
 ```
-GET /client/{clientId}/user/{userId}
+GET /client/{clientId}/user/{userId}/auth
 ```
 
 __NOTE:__ This can also be requested via email:
 
 ```
-GET /client/{clientId}/user/email/{userEmail}
+GET /client/{clientId}/user/email/{userEmail}/auth
 ```
 
 ### Response
