@@ -3,7 +3,7 @@ The **Authum Service API** provides the core functionality (client / user regist
 http://authum.hoodbluck.com
 https://authum.herokuapp.com
 ```
-
+# User
 ## User Registration
 See [Action Diagram here] (https://cloud.githubusercontent.com/assets/982808/8762580/710a53f4-2d4b-11e5-8077-123ecc2e232b.png).
 
@@ -94,3 +94,21 @@ POST /user/email/{userEmail}/client/{clientId}
 Name|  Type | Content
 --- | ---  | ---
 `authorized` | `boolean` | True if the user accepted, false otherwise.
+# Client
+## Client Registration
+A Client (third-party application) can register to the Authum service.
+
+```
+POST /client
+```
+### Parameters
+Type | Content
+---  | ---
+`application/json` | A client object.
+
+## Response
+See generic **AuthumResponse** structure on [Models](https://github.com/Hoodbluck/doc/wiki/Models#authumresponse) page.
+
+Code | Status | Value | Description
+---    | ---  | ---   | ---
+`0`    | `success` | `` | The client was registered.
