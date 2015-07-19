@@ -134,6 +134,7 @@ Code | Status | Value | Description
 `-1`   | `user_unauthorized` | | The user declined or failed the notification authentication.
 
 # Notification
+The notifications are managed through the client's user agent, which currently supports GCM (Google's Cloud Message) and APNS (Apple Push Notification Service).
 ## APNS Notification
 The APNS Notification's payload looks like this:
 ```
