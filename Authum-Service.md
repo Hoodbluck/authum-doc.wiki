@@ -77,19 +77,19 @@ Code | Status | Value | Description
 If an authorization notification request is presented to the user, it can respond it to the Authum service.
 
 ```
-POST /user/{userId}/client/{clientId}/auth
+POST /user/{userId}/client/{clientId}/auth/{authorized}
 ```
 
 __NOTE:__ This also can be responded via email:
 
 ```
-POST /user/email/{userEmail}/client/{clientId}/auth
+POST /user/email/{userEmail}/client/{clientId}/auth/{authorized}
 ```
 
-### Parameters
+### Path Parameters
 Name|  Type | Content
 --- | ---  | ---
-`authorized` | `boolean` | True if the user accepted, false otherwise.
+`authorized` | `string` | `"1"` if the user accepted, `"0"` otherwise.
 
 # Client
 ## Client Registration
