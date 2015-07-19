@@ -11,6 +11,14 @@ Field | Type | Description
 `password` | `string` | User's password.
 `deviceToken` | `string` | User's device token.
 
+## Client
+This model represents Authum clients (third-party applications).
+
+Field | Type | Description
+---   | ---  | ---
+`clientId` | `string` | Client's id.
+`name` | `string` | Client's id.
+
 ## AuthumResponse
 This is a generic response model returned for diverse API actions in Authum, targeted for the mobile applications.
 
