@@ -141,7 +141,8 @@ The APNS Notification's payload:
 {
     "aps": {
         "alert": "Alert content",
-        "category": "AUTHENTICATE_CATEGORY"
+        "category": "AUTHENTICATE_CATEGORY",
+        "sound": "default"
     },
     "clientId": "clientId"
 }
