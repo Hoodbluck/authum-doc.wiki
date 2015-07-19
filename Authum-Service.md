@@ -103,7 +103,7 @@ Type | Content
 ---  | ---
 `application/json` | A client. See [Models](https://github.com/Hoodbluck/authum-doc/wiki/Models#client) for `Client` structure.
 
-## Response
+### Response
 See generic **AuthumResponse** structure on [Models](https://github.com/Hoodbluck/doc/wiki/Models#authumresponse) page.
 
 Code | Status | Value | Description
@@ -124,7 +124,7 @@ __NOTE:__ This can also be requested via email:
 GET /client/{clientId}/user/email/{userEmail}
 ```
 
-## Response
+### Response
 See generic **AuthumResponse** structure on [Models](https://github.com/Hoodbluck/doc/wiki/Models#authumresponse) page.
 
 Code | Status | Value | Description
