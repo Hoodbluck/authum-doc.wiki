@@ -73,27 +73,24 @@ Code | Status | Value | Description
 `0`    | `success` | `{user}` | The credentials are valid.
 `-1`   | `login_invalid` | `"The user's email or password is wrong"` | The credentials are invalid.
 
-## User Authorization Response via userId
+## User Authorization Response
 If an authorization notification request is presented to the user, it can respond it to the Authum service.
 
 ```
 POST /user/{userId}/client/{clientId}
 ```
-### Parameters
-Name|  Type | Content
---- | ---  | ---
-`authorized` | `boolean` | True if the user accepted, false otherwise.
 
-## User Authorization Response via email
-If an authorization notification request is presented to the user, it can respond it to the Authum service.
+__NOTE:__ This also can be responded via email:
 
 ```
 POST /user/email/{userEmail}/client/{clientId}
 ```
+
 ### Parameters
 Name|  Type | Content
 --- | ---  | ---
 `authorized` | `boolean` | True if the user accepted, false otherwise.
+
 # Client
 ## Client Registration
 A Client (third-party application) can register to the Authum service.
@@ -113,13 +110,20 @@ Code | Status | Value | Description
 ---    | ---  | ---   | ---
 `0`    | `success` | `` | The client was registered.
 
-## Client Authorization Request via userId
+## Client Authorization Request
 A Client (third-party application) can request authorization to a given user for their application.
 This is an synchronous call that will wait for the user's authorization with a timeout of 25 seconds.
 
 ```
 GET /client/{clientId}/user/{userId}
 ```
+
+__NOTE:__ This can also be requested via email:
+
+```
+GET /client/{clientId}/user/email/{userEmail}
+```
+
 ## Response
 See generic **AuthumResponse** structure on [Models](https://github.com/Hoodbluck/doc/wiki/Models#authumresponse) page.
 
