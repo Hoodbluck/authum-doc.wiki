@@ -112,3 +112,19 @@ See generic **AuthumResponse** structure on [Models](https://github.com/Hoodbluc
 Code | Status | Value | Description
 ---    | ---  | ---   | ---
 `0`    | `success` | `` | The client was registered.
+
+## Client Authorization Request via userId
+A Client (third-party application) can request authorization to a given user for their application.
+This is an synchronous call that will wait for the user's authorization with a timeout of 25 seconds.
+
+```
+GET /client/{clientId}/user/{userId}
+```
+## Response
+See generic **AuthumResponse** structure on [Models](https://github.com/Hoodbluck/doc/wiki/Models#authumresponse) page.
+
+Code | Status | Value | Description
+---    | ---  | ---   | ---
+`0`    | `success` | `user` | The authorized user. See [Models](https://github.com/Hoodbluck/authum-doc/wiki/Models#user) for user structure.
+`-1`   | `user_time_out` | | The user notification was never engaged.
+`-1`   | `user_unauthorized` | | The user declined or failed the notification authentication.
